@@ -13,7 +13,7 @@ Kho lưu trữ học tập: làm quen với GitHub cơ bản và ứng dụng Cl
 
 ### Giai đoạn 1 – Nền tảng GitHub (Ngày 1–5)
 
-- [ ] **Ngày 1:** Tạo tài khoản, repository đầu tiên, viết `README.md`.
+- [x] **Ngày 1:** Tạo tài khoản, repository đầu tiên, viết `README.md`.
 - [ ] **Ngày 2:** Cài đặt Git; thực hành `clone`, `add`, `commit`, `push`.
 - [ ] **Ngày 3:** Làm việc với nhánh (`branch`, `merge`).
 - [ ] **Ngày 4:** Pull Request và quy trình review.
