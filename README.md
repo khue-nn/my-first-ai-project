@@ -1,6 +1,6 @@
 # my-first-ai-project
 
-Kho lưu trữ học tập: làm quen GitHub cơ bản và ứng dụng Claude AI vào công việc, học tập hằng ngày.
+Kho lưu trữ học tập: làm quen với GitHub cơ bản và ứng dụng Claude AI vào công việc, học tập hằng ngày.
 
 ## 🎯 Mục tiêu
 
@@ -11,34 +11,34 @@ Kho lưu trữ học tập: làm quen GitHub cơ bản và ứng dụng Claude A
 
 ## 🗓️ Lộ trình 14 ngày
 
-**Giai đoạn 1 – Nền tảng GitHub (Ngày 1–5)**
+### Giai đoạn 1 – Nền tảng GitHub (Ngày 1–5)
 
-- [ ] Ngày 1: Tạo tài khoản, repository đầu tiên, viết `README.md`.
-- [ ] Ngày 2: Cài đặt Git, `clone`, `add`, `commit`, `push`.
-- [ ] Ngày 3: Làm việc với nhánh (`branch`, `merge`).
-- [ ] Ngày 4: Pull Request và quy trình review.
-- [ ] Ngày 5: Quản lý công việc bằng Issues và Projects.
+- [ ] **Ngày 1:** Tạo tài khoản, repository đầu tiên, viết `README.md`.
+- [ ] **Ngày 2:** Cài đặt Git; thực hành `clone`, `add`, `commit`, `push`.
+- [ ] **Ngày 3:** Làm việc với nhánh (`branch`, `merge`).
+- [ ] **Ngày 4:** Pull Request và quy trình review.
+- [ ] **Ngày 5:** Quản lý công việc bằng Issues và Projects.
 
-**Giai đoạn 2 – Ứng dụng Claude AI (Ngày 6–10)**
+### Giai đoạn 2 – Ứng dụng Claude AI (Ngày 6–10)
 
-- [ ] Ngày 6: Nguyên tắc viết prompt hiệu quả.
-- [ ] Ngày 7: Dùng Claude để viết và chỉnh sửa tài liệu.
-- [ ] Ngày 8: Tóm tắt, phân tích tài liệu và số liệu.
-- [ ] Ngày 9: Hỗ trợ lập trình: giải thích, sửa lỗi, tạo script.
-- [ ] Ngày 10: Xây dựng thư viện prompt mẫu trong repo.
+- [ ] **Ngày 6:** Nguyên tắc viết prompt hiệu quả.
+- [ ] **Ngày 7:** Dùng Claude để viết và chỉnh sửa tài liệu.
+- [ ] **Ngày 8:** Tóm tắt, phân tích tài liệu và số liệu.
+- [ ] **Ngày 9:** Hỗ trợ lập trình: giải thích code, sửa lỗi, tạo script.
+- [ ] **Ngày 10:** Xây dựng thư viện prompt mẫu trong repo.
 
-**Giai đoạn 3 – Tổng hợp và hoàn thiện (Ngày 11–14)**
+### Giai đoạn 3 – Tổng hợp và hoàn thiện (Ngày 11–14)
 
-- [ ] Ngày 11: Kết hợp GitHub và Claude vào một quy trình làm việc hoàn chỉnh.
-- [ ] Ngày 12: Thực hành dự án nhỏ từ đầu đến cuối.
-- [ ] Ngày 13: Rà soát, chuẩn hóa tài liệu và cấu trúc thư mục.
-- [ ] Ngày 14: Tổng kết, đánh giá kết quả và đặt mục tiêu tiếp theo.
+- [ ] **Ngày 11:** Kết hợp GitHub và Claude thành một quy trình làm việc hoàn chỉnh.
+- [ ] **Ngày 12:** Thực hành một dự án nhỏ từ đầu đến cuối.
+- [ ] **Ngày 13:** Rà soát, chuẩn hóa tài liệu và cấu trúc thư mục.
+- [ ] **Ngày 14:** Tổng kết, đánh giá kết quả và đặt mục tiêu tiếp theo.
 
 ## 📝 Quy ước ghi chú cập nhật phiên bản
 
 ### Đánh số phiên bản
 
-- Theo định dạng `vMAJOR.MINOR.PATCH` (ví dụ: `v0.3.1`).
+- Định dạng: `vMAJOR.MINOR.PATCH` (ví dụ: `v0.3.1`).
 - `MAJOR`: thay đổi lớn về cấu trúc hoặc nội dung repo.
 - `MINOR`: bổ sung nội dung hoặc tính năng mới.
 - `PATCH`: sửa lỗi nhỏ, chỉnh câu chữ, định dạng.
@@ -56,7 +56,17 @@ Kho lưu trữ học tập: làm quen GitHub cơ bản và ứng dụng Claude A
 
 ### Ghi chú cập nhật (`CHANGELOG.md`)
 
-- Mỗi phiên bản gồm: số phiên bản, ngày phát hành (`YYYY-MM-DD`) và danh sách thay đổi.
+- Mỗi phiên bản ghi: số phiên bản, ngày phát hành (`YYYY-MM-DD`) và danh sách thay đổi.
 - Nhóm thay đổi theo mục: **Thêm mới**, **Thay đổi**, **Sửa lỗi**.
 - Phiên bản mới nhất đặt ở đầu tệp.
 - Mỗi ngày hoàn thành trong lộ trình ứng với ít nhất một commit.
+
+Ví dụ:
+
+```markdown
+## [v0.2.0] - 2026-12-03
+### Thêm mới
+- Ghi chú ngày 2: các lệnh Git cơ bản.
+### Sửa lỗi
+- Sửa lỗi chính tả trong README.
+```
