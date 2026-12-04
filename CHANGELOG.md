@@ -1,0 +1,18 @@
+# Changelog
+
+Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
+
+## [v0.2.0] - 2026-12-03
+
+### Thêm mới
+
+- `CLAUDE.md`: hướng dẫn cho Claude khi làm việc trong repo.
+- Thư mục `notes/` kèm mẫu ghi chú hằng ngày.
+- Thư mục `prompts/` cho thư viện prompt mẫu.
+- `CHANGELOG.md`.
+
+## [v0.1.0] - 2026-12-03
+
+### Thay đổi
+
+- Chuẩn hóa `README.md`: mục tiêu, lộ trình 14 ngày, quy ước phiên bản.
