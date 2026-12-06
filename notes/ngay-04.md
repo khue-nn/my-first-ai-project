@@ -5,6 +5,7 @@
 ## Mục tiêu
 
 - Học tập thật tốt để ứng dụng cho công việc
+- Làm bài tập lần 3
 
 ## Nội dung đã học
 
