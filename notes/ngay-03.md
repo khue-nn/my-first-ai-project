@@ -1,6 +1,6 @@
-# Ngày XX – Ngày 03 - Branch và merge
+# Ngày 03 – Branch và merge
 
-**Ngày học:** YYYY-MM-DD
+**Ngày học:** 2026-12-04
 
 ## Mục tiêu
 
