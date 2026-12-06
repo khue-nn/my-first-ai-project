@@ -2,7 +2,7 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
-## [v0.2.0] - 2026-12-03
+## [v0.3.0] - 2026-12-06
 
 ### Thêm mới
 
