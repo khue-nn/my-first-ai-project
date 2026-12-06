@@ -2,8 +2,17 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
-## [v0.2.0] - 2026-12-03
 ## [v0.3.0] - 2026-12-06
+
+### Thêm mới
+
+- Ghi chú ngày 3 và ngày 4.
+
+### Sửa lỗi
+
+- Tiêu đề notes/ngay-03.md.
+
+## [v0.2.0] - 2026-12-03
 
 ### Thêm mới
 
@@ -11,9 +20,7 @@ Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu 
 - Thư mục `notes/` kèm mẫu ghi chú hằng ngày.
 - Thư mục `prompts/` cho thư viện prompt mẫu.
 - `CHANGELOG.md`.
-- Ghi chú ngày 3 và ngày 4
-### Sửa lỗi
-- Tiêu đề notes/ngay-03.md
+
 ## [v0.1.0] - 2026-12-03
 
 ### Thay đổi
