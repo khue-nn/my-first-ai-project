@@ -4,10 +4,8 @@
 
 ## Mục tiêu
 
-### Thêm mới
-- Ghi chú ngày 3 và ngày 4
-### Sửa lỗi
-- Tiêu đề notes/ngay-03.md
+- Học tập thật tốt để ứng dụng cho công việc
+- Làm bài tập lần 3
 
 ## Nội dung đã học
 

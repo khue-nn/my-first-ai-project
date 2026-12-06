@@ -6,6 +6,16 @@ Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu 
 
 ### Thêm mới
 
+- Ghi chú ngày 3 và ngày 4.
+
+### Sửa lỗi
+
+- Tiêu đề notes/ngay-03.md.
+
+## [v0.2.0] - 2026-12-03
+
+### Thêm mới
+
 - `CLAUDE.md`: hướng dẫn cho Claude khi làm việc trong repo.
 - Thư mục `notes/` kèm mẫu ghi chú hằng ngày.
 - Thư mục `prompts/` cho thư viện prompt mẫu.
