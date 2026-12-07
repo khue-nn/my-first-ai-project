@@ -9,7 +9,7 @@
 
 ## Nội dung đã học
 
-- 
+- tạo nhánh, xử lý công việc và review công việc trước khi merge
 
 ## Thực hành
 
@@ -18,12 +18,13 @@
 
 ## Khó khăn và cách giải quyết
 
-- 
+- có gắng hiểu cách làm việc với pull request
 
 ## Ghi nhớ chính
 
-- 
+- nhớ các lệnh trước và sau khi merge
+- đặc biệt là nhớ lưu các thay đổi
 
 ## Việc tiếp theo
 
-- 
+- luyện tập thật nhiều
