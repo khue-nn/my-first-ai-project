@@ -2,6 +2,13 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
+## [v0.5.0] - 2026-12-08
+
+### Thêm mới
+
+- Thư viện prompt: nguyên tắc viết prompt.
+- Ghi chú ngày 6.
+
 ## [v0.4.0] - 2026-12-07
 
 ### Thêm mới
