@@ -2,6 +2,18 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
+## [v0.6.0] - 2026-12-08
+
+### Thêm mới
+
+- Thư viện prompt: viết và chỉnh sửa tài liệu.
+- Ghi chú ngày 7.
+
+### Sửa lỗi
+
+- Định dạng khối code trong nguyen-tac-viet-prompt.md.
+- Rút gọn ghi chú ngày 6, thay tên thật bằng tên giả.
+
 ## [v0.5.0] - 2026-12-08
 
 ### Thêm mới

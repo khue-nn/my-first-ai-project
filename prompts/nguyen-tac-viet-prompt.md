@@ -27,12 +27,12 @@ Câu nên thêm: "Nếu thiếu thông tin, hãy hỏi tôi trước."
   ```text
   - Hãy viết nội dung file README.md bằng tiếng Việt, định dạng Markdown rõ ràng, chuyên nghiệp cho repository học tập my-first-ai-project. Nội dung gồm:
 
-- Giới thiệu ngắn gọn mục tiêu của kho lưu trữ (học GitHub cơ bản và ứng dụng Claude AI trong công việc/học tập).
+  - Giới thiệu ngắn gọn mục tiêu của kho lưu trữ (học GitHub cơ bản và ứng dụng Claude AI trong công việc/học tập).
 
-- Lộ trình 14 ngày đang thực hiện.
-- Quy ước ghi chú cập nhật phiên bản.
-- Yêu cầu: Trình bày súc tích, có heading và bullet points, không thêm lời bình luận ngoài lề để tôi copy trực tiếp
-- Nếu thiếu thông tin, hãy hỏi tôi trước
+  - Lộ trình 14 ngày đang thực hiện.
+  - Quy ước ghi chú cập nhật phiên bản.
+  - Yêu cầu: Trình bày súc tích, có heading và bullet points, không thêm lời bình luận ngoài lề để tôi copy trực tiếp
+  - Nếu thiếu thông tin, hãy hỏi tôi trước
   ```
 
 - **Ghi chú:** kết quả thực tế, cách cải thiện.
