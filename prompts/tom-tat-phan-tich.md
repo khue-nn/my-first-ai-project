@@ -35,13 +35,7 @@ Chỉ dùng số liệu trong file.
 
 - Đã thử:
   ```text
-  hang_muc,du_toan_trieu,thuc_te_trieu
-  Thép,850,912
-  Xi măng,420,398
-  Cát đá,260,301
-  Gạch,180,176
-  Keo dán gạch,45,52
-  Nhân công,1200,1265
+  Viết giúp tôi một email xin nghỉ việc đến công ty A (sếp của tôi là anh Phong), tôi là nhân viên bộ phận thu mua. Tôi xin nghỉ việc vì muốn có một thời gian nghỉ ngơi và chọn một hướng đi mới cho bản thân. Giọng văn nhẹ nhàng, biết ơn và lịch sự 
   ```
 - Claude làm đúng / sai ở đâu: Claude làm đúng
-- Lần sau sẽ: Luyện tập nhiều hơns
+- Lần sau sẽ: Luyện tập nhiều hơn
