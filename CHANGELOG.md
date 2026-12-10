@@ -2,7 +2,21 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
-## [v0.6.0] - 2026-12-08
+## [v0.7.0] - 2026-12-10
+
+### Thêm mới
+
+- Thư viện prompt: tóm tắt và phân tích.
+- Dữ liệu mẫu data/chi-phi-mau.csv.
+- Ghi chú ngày 8.
+
+### Sửa lỗi
+
+- Khối code trong viet-va-sua-tai-lieu.md.
+- Điền ghi chú còn thiếu của ngày 6, 7.
+- Ngày của v0.6.0.
+
+## [v0.6.0] - 2026-12-09
 
 ### Thêm mới
 

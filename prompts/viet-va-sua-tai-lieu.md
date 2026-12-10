@@ -39,12 +39,12 @@ Từ các ý dưới đây, viết [loại văn bản] gửi [người đọc] �
 ## Ghi chú
 
 - Đã thử: 
-'''text
+```text
   Viết giúp tôi một email xin nghỉ việc đến công ty A (sếp của tôi là anh Phong), tôi là nhân viên bộ phận thu mua. Tôi xin nghỉ việc vì muốn có một thời gian nghỉ ngơi và chọn một hướng đi mới cho bản thân. Giọng văn nhẹ nhàng, biết ơn và lịch sự.
-  '''
+  ```
   
 - Kết quả:
-'''text
+```text
   Đơn xin nghỉ việc – [Họ và tên] – Bộ phận Thu mua
 
   Kính gửi anh Phong,
@@ -63,9 +63,9 @@ Từ các ý dưới đây, viết [loại văn bản] gửi [người đọc] �
   [Họ và tên]
   Bộ phận Thu mua – Công ty A
   [Số điện thoại]
-  '''
+  ```
 - Lần sau sẽ:
-'''text
+```text
   Đơn xin nghỉ việc – Nguyễn Văn S – Bộ phận Thu mua
 
   Kính gửi anh Phong,
@@ -83,4 +83,4 @@ Từ các ý dưới đây, viết [loại văn bản] gửi [người đọc] �
   Trân trọng,
   Nguyễn Văn S
   Bộ phận Thu mua – Công ty A
-  '''
+  ```
