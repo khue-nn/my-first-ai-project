@@ -2,6 +2,23 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
+## [v0.8.0] - 2026-12-10
+
+### Thêm mới
+
+- Script scripts/phan-tich-chi-phi.ps1.
+- Thư viện prompt: hỗ trợ lập trình.
+- Ghi chú ngày 9.
+
+### Thay đổi
+
+- CLAUDE.md: thêm thư mục data/ và scripts/.
+
+### Sửa lỗi
+
+- Ô tích ngày 8 trong README.
+- Hoàn thiện ghi chú, thư viện prompt ngày 6–8.
+
 ## [v0.7.0] - 2026-12-10
 
 ### Thêm mới

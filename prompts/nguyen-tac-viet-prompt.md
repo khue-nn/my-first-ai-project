@@ -35,5 +35,5 @@ Câu nên thêm: "Nếu thiếu thông tin, hãy hỏi tôi trước."
   - Nếu thiếu thông tin, hãy hỏi tôi trước
   ```
 
-- **Ghi chú:** kết quả thực tế, cách cải thiện.
- - Kết quả ổn
+- **Ghi chú:**
+  - Kết quả ổn

@@ -12,8 +12,8 @@
 
 ## Thực hành
 
-- Lệnh / prompt đã dùng:
-- Kết quả:
+- Lệnh / prompt đã dùng: Đã thực thành
+- Kết quả: kết quả ổn
 
 ## Khó khăn và cách giải quyết
 
