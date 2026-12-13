@@ -12,8 +12,8 @@
 
 ## Thực hành
 
-- Lệnh / prompt đã dùng:
-- Kết quả:
+- Lệnh / prompt đã dùng: nhờ Claude rà soát thư mục `prompts/`, tạo `thu-email.md` và mục lục `prompts/README.md`.
+- Kết quả: dùng mẫu thư từ chối cho việc thật, Claude hỏi lại ngày gửi, chức vụ người nhận và người ký trước khi viết.
 
 ## Khó khăn và cách giải quyết
 

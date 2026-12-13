@@ -11,6 +11,7 @@ Các prompt đã dùng thử và chuẩn hóa thành mẫu, chỉ cần thay cá
 | Viết và sửa | [viet-va-sua-tai-lieu.md](viet-va-sua-tai-lieu.md) | Sửa chính tả, giữ nguyên nội dung · Rút gọn · Đổi giọng văn cho người đọc khác · Soạn từ dàn ý | Đã có bản nháp hoặc dàn ý |
 | Tóm tắt, số liệu | [tom-tat-phan-tich.md](tom-tat-phan-tich.md) | Tóm tắt cho người ra quyết định · Phân tích bảng số liệu | Tài liệu dài, bảng số liệu |
 | Lập trình | [lap-trinh.md](lap-trinh.md) | Giải thích code · Sửa lỗi · Tạo script mới | Cần máy làm việc lặp đi lặp lại |
+| GitHub | [github.md](github.md) | Tạo Issue và nhánh mới · Tóm tắt thay đổi trước khi commit · Commit, push và tạo PR · Dọn dẹp sau khi merge | Nhờ Claude chạy quy trình GitHub |
 
 ## Cách dùng
 

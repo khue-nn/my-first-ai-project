@@ -25,11 +25,11 @@ Kho lưu trữ học tập: làm quen với GitHub cơ bản và ứng dụng Cl
 - [x] **Ngày 7:** Dùng Claude để viết và chỉnh sửa tài liệu.
 - [x] **Ngày 8:** Tóm tắt, phân tích tài liệu và số liệu.
 - [x] **Ngày 9:** Hỗ trợ lập trình: giải thích code, sửa lỗi, tạo script.
-- [10] **Ngày 10:** Xây dựng thư viện prompt mẫu trong repo.
+- [x] **Ngày 10:** Xây dựng thư viện prompt mẫu trong repo.
 
 ### Giai đoạn 3 – Tổng hợp và hoàn thiện (Ngày 11–14)
 
-- [ ] **Ngày 11:** Kết hợp GitHub và Claude thành một quy trình làm việc hoàn chỉnh.
+- [x] **Ngày 11:** Kết hợp GitHub và Claude thành một quy trình làm việc hoàn chỉnh.
 - [ ] **Ngày 12:** Thực hành một dự án nhỏ từ đầu đến cuối.
 - [ ] **Ngày 13:** Rà soát, chuẩn hóa tài liệu và cấu trúc thư mục.
 - [ ] **Ngày 14:** Tổng kết, đánh giá kết quả và đặt mục tiêu tiếp theo.
