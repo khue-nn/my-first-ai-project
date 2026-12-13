@@ -2,6 +2,23 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
+## [v0.10.0] - 2026-12-13
+
+### Thêm mới
+
+- Thư viện prompt: làm việc với GitHub qua Claude (github.md).
+- Ghi chú ngày 11.
+
+### Thay đổi
+
+- Mục lục thư viện trong prompts/README.md: thêm github.md.
+- Điền mục Thực hành trong ghi chú ngày 10.
+
+### Sửa lỗi
+
+- Ô tích ngày 10 trong README.
+- Ô ngày bị trùng trong mẫu thư từ chối (thu-email.md).
+
 ## [v0.9.0] - 2026-12-13
 
 ### Thêm mới

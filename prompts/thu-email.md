@@ -6,7 +6,7 @@
 - **Prompt:**
 
   ```text
-  Viết một lá thư từ chối hợp tác gửi [người nhận, chức vụ] của [công ty đối tác] vào ngày [ngày viết thư]
+  Viết một lá thư từ chối hợp tác gửi [người nhận, chức vụ] của [công ty đối tác].
 
   Bối cảnh: tôi là [người ký, chức vụ] của [công ty tôi], nhà thầu xây dựng. Đối tác đã trao đổi và báo giá [loại sản phẩm/dịch vụ] cho [tên công trình]. Chúng tôi thông báo đã chọn nhà cung cấp khác.
 
