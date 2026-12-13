@@ -33,9 +33,6 @@ Chỉ dùng số liệu trong file.
 
 ## Ghi chú
 
-- Đã thử:
-  ```text
-  Viết giúp tôi một email xin nghỉ việc đến công ty A (sếp của tôi là anh Phong), tôi là nhân viên bộ phận thu mua. Tôi xin nghỉ việc vì muốn có một thời gian nghỉ ngơi và chọn một hướng đi mới cho bản thân. Giọng văn nhẹ nhàng, biết ơn và lịch sự 
-  ```
-- Claude làm đúng / sai ở đâu: Claude làm đúng
-- Lần sau sẽ: Luyện tập nhiều hơn
+- **Đã thử:** prompt "Phân tích bảng số liệu" với file `data/chi-phi-mau.csv`.
+- **Claude làm đúng / sai ở đâu:** Claude làm đúng: tổng vượt dự toán 149 triệu (khoảng 5%), xếp hạng đúng theo cả số tiền và %.
+- **Lần sau sẽ:** luyện tập nhiều hơn.

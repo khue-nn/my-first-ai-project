@@ -2,6 +2,22 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
+## [v0.9.0] - 2026-12-13
+
+### Thêm mới
+
+- Thư viện prompt: thư và email công việc (thu-email.md).
+- Mục lục thư viện trong prompts/README.md.
+- Ghi chú ngày 10.
+
+### Thay đổi
+
+- Chuẩn hóa Ghi chú trong các file prompt.
+
+### Sửa lỗi
+
+- Prompt dán nhầm trong tom-tat-phan-tich.md.
+
 ## [v0.8.0] - 2026-12-10
 
 ### Thêm mới
