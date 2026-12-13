@@ -1,16 +1,26 @@
 # Thư viện prompt mẫu
 
-Mỗi file là một chủ đề, ví dụ `viet-tai-lieu.md`, `tom-tat.md`, `lap-trinh.md`.
+Các prompt đã dùng thử và chuẩn hóa thành mẫu, chỉ cần thay các [ô] là dùng lại được.
 
-## Mẫu cho mỗi prompt
+## Mục lục
 
-### Tên prompt
+| Chủ đề | File | Các prompt bên trong | Dùng khi |
+|---|---|---|---|
+| Nguyên tắc | [nguyen-tac-viet-prompt.md](nguyen-tac-viet-prompt.md) | Khung 6 phần · Học Github và Claude AI trong 14 ngày | Viết bất kỳ prompt mới nào |
+| Thư, email | [thu-email.md](thu-email.md) | Thư từ chối hợp tác · Email xin nghỉ việc | Cần gửi thư, email công việc |
+| Viết và sửa | [viet-va-sua-tai-lieu.md](viet-va-sua-tai-lieu.md) | Sửa chính tả, giữ nguyên nội dung · Rút gọn · Đổi giọng văn cho người đọc khác · Soạn từ dàn ý | Đã có bản nháp hoặc dàn ý |
+| Tóm tắt, số liệu | [tom-tat-phan-tich.md](tom-tat-phan-tich.md) | Tóm tắt cho người ra quyết định · Phân tích bảng số liệu | Tài liệu dài, bảng số liệu |
+| Lập trình | [lap-trinh.md](lap-trinh.md) | Giải thích code · Sửa lỗi · Tạo script mới | Cần máy làm việc lặp đi lặp lại |
 
-- **Mục đích:** dùng khi nào.
-- **Prompt:**
+## Cách dùng
 
-  ```text
-  Nội dung prompt, ghi rõ [phần cần thay thế].
-  ```
+1. Tìm chủ đề phù hợp trong bảng, bấm vào tên file.
+2. Copy prompt trong khối `text`.
+3. Thay các [ô] bằng thông tin thật, rồi gửi cho Claude.
 
-- **Ghi chú:** kết quả thực tế, cách cải thiện.
+## Quy ước
+
+- Ô cần thay viết [trong ngoặc vuông].
+- Mỗi prompt có 3 phần: **Mục đích**, **Prompt** (trong khối `text`), **Ghi chú**.
+- Ghi chú ngắn: đã thử gì, kết quả, lần sau sẽ sửa gì. Không dán nguyên câu trả lời của Claude.
+- Không ghi tên thật (người, công ty, công trình). Prompt đã điền thông tin thật chỉ dùng trong khung chat, không lưu vào repo.

@@ -38,31 +38,6 @@ Từ các ý dưới đây, viết [loại văn bản] gửi [người đọc] �
 
 ## Ghi chú
 
-- Đã thử: 
-```text
-  Viết giúp tôi một email xin nghỉ việc đến công ty A (sếp của tôi là anh Phong), tôi là nhân viên bộ phận thu mua. Tôi xin nghỉ việc vì muốn có một thời gian nghỉ ngơi và chọn một hướng đi mới cho bản thân. Giọng văn nhẹ nhàng, biết ơn và lịch sự.
-  ```
-  
-- Kết quả:
-```text
-  Đơn xin nghỉ việc – [Họ và tên] – Bộ phận Thu mua
-
-  Kính gửi anh Phong,
-
-  Em là [Họ và tên], nhân viên bộ phận Thu mua. Em xin phép gửi đến anh nguyện vọng được nghỉ việc tại Công ty A. Ngày làm việc cuối cùng em dự kiến là [ngày/tháng/năm].
-
-  Sau một thời gian gắn bó, em mong muốn có khoảng thời gian nghỉ ngơi để suy nghĩ và chọn một hướng đi mới cho bản thân. Đây là quyết định em đã cân nhắc kỹ.
-
-  Em xin chân thành cảm ơn anh đã luôn tin tưởng, chỉ dẫn và tạo điều kiện cho em trong suốt thời gian qua. Những kinh nghiệm học được ở bộ phận Thu mua và ở Công ty A sẽ là hành trang quý giá của em.
-
-  Trong thời gian còn lại, em sẽ bàn giao đầy đủ công việc, hồ sơ nhà cung cấp và các đơn hàng đang theo dõi cho người được anh phân công.
-
-  Kính chúc anh và Công ty A luôn mạnh khỏe, thành công.
-
-  Trân trọng,
-  [Họ và tên]
-  Bộ phận Thu mua – Công ty A
-  [Số điện thoại]
-  ```
-- Lần sau sẽ:
-- Viết prompt kỹ hơn
+- **Đã thử:** viết email xin nghỉ việc, sau đó góp ý một lượt để rút gọn dưới 200 chữ và bổ sung họ tên, ngày nghỉ, người nhận bàn giao.
+- **Kết quả:** bản đầu thiếu thông tin nên Claude để trống các ô; sau một lượt góp ý thì email dùng được.
+- **Lần sau sẽ:** viết prompt kỹ hơn, nêu đủ thông tin và độ dài ngay từ đầu. Mẫu đầy đủ: xem [thu-email.md](thu-email.md).
