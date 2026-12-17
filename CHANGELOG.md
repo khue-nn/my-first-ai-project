@@ -2,6 +2,14 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
+## [v0.11.0] - 2026-12-17
+
+### Thêm mới
+
+- Dữ liệu mẫu data/bao-gia-mau.csv.
+- Script scripts/so-sanh-bao-gia.ps1.
+- Ghi chú ngày 12.
+
 ## [v0.10.0] - 2026-12-13
 
 ### Thêm mới

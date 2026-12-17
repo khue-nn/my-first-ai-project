@@ -30,7 +30,7 @@ Kho lưu trữ học tập: làm quen với GitHub cơ bản và ứng dụng Cl
 ### Giai đoạn 3 – Tổng hợp và hoàn thiện (Ngày 11–14)
 
 - [x] **Ngày 11:** Kết hợp GitHub và Claude thành một quy trình làm việc hoàn chỉnh.
-- [ ] **Ngày 12:** Thực hành một dự án nhỏ từ đầu đến cuối.
+- [x] **Ngày 12:** Thực hành một dự án nhỏ từ đầu đến cuối.
 - [ ] **Ngày 13:** Rà soát, chuẩn hóa tài liệu và cấu trúc thư mục.
 - [ ] **Ngày 14:** Tổng kết, đánh giá kết quả và đặt mục tiêu tiếp theo.
 
