@@ -15,6 +15,7 @@ Hướng dẫn cho Claude khi làm việc trong repository này.
 - `prompts/`: thư viện prompt mẫu, mỗi file một chủ đề.
 - `data/`: dữ liệu mẫu để thực hành (CSV), không chứa dữ liệu thật.
 - `scripts/`: script PowerShell; lưu UTF-8 with BOM, chạy bằng `powershell -ExecutionPolicy Bypass -File scripts/tên-file.ps1`.
+
 ## Quy ước
 
 - Toàn bộ nội dung viết bằng tiếng Việt, định dạng Markdown, súc tích, dùng heading và bullet points.

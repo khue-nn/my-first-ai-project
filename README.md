@@ -9,6 +9,15 @@ Kho lưu trữ học tập: làm quen với GitHub cơ bản và ứng dụng Cl
 - Lưu lại toàn bộ quá trình học dưới dạng ghi chú, prompt mẫu và sản phẩm thực hành.
 - Hình thành thói quen làm việc có hệ thống: ghi chép, kiểm soát phiên bản, cải tiến liên tục.
 
+## 📁 Cấu trúc repo
+
+- [`notes/`](notes/): ghi chú mỗi ngày học (`ngay-01.md` … `ngay-14.md`), theo mẫu `_mau.md`.
+- [`prompts/`](prompts/): thư viện prompt mẫu dùng lại được; mục lục ở [`prompts/README.md`](prompts/README.md).
+- [`data/`](data/): dữ liệu mẫu (CSV) để thực hành, không chứa dữ liệu thật.
+- [`scripts/`](scripts/): script PowerShell đọc dữ liệu mẫu và in kết quả.
+- [`CHANGELOG.md`](CHANGELOG.md): lịch sử các phiên bản.
+- [`CLAUDE.md`](CLAUDE.md): hướng dẫn cho Claude khi làm việc trong repo.
+
 ## 🗓️ Lộ trình 14 ngày
 
 ### Giai đoạn 1 – Nền tảng GitHub (Ngày 1–5)
@@ -31,7 +40,7 @@ Kho lưu trữ học tập: làm quen với GitHub cơ bản và ứng dụng Cl
 
 - [x] **Ngày 11:** Kết hợp GitHub và Claude thành một quy trình làm việc hoàn chỉnh.
 - [x] **Ngày 12:** Thực hành một dự án nhỏ từ đầu đến cuối.
-- [ ] **Ngày 13:** Rà soát, chuẩn hóa tài liệu và cấu trúc thư mục.
+- [x] **Ngày 13:** Rà soát, chuẩn hóa tài liệu và cấu trúc thư mục.
 - [ ] **Ngày 14:** Tổng kết, đánh giá kết quả và đặt mục tiêu tiếp theo.
 
 ## 📝 Quy ước ghi chú cập nhật phiên bản
