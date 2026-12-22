@@ -4,7 +4,7 @@
 
 ## Mục tiêu
 
-- Học cách dùng claude hỗ trợ lập trình
+- Học cách dùng Claude hỗ trợ lập trình
 
 ## Nội dung đã học
 

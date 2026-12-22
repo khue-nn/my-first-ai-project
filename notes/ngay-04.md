@@ -9,22 +9,22 @@
 
 ## Nội dung đã học
 
-- tạo nhánh, xử lý công việc và review công việc trước khi merge
+- Tạo nhánh, xử lý công việc và review công việc trước khi merge
 
 ## Thực hành
 
-- Lệnh / prompt đã dùng:
-- Kết quả:
+- Lệnh / prompt đã dùng: tạo nhánh `ngay-4-pull-request` và `ngay-4-bo-sung`, push lên GitHub, mở Pull Request, xem Files changed rồi merge.
+- Kết quả: merge PR #1, #2, #3; làm lại bài tập Pull Request lần nữa cho chắc.
 
 ## Khó khăn và cách giải quyết
 
-- có gắng hiểu cách làm việc với pull request
+- Cố gắng hiểu cách làm việc với Pull Request
 
 ## Ghi nhớ chính
 
-- nhớ các lệnh trước và sau khi merge
-- đặc biệt là nhớ lưu các thay đổi
+- Nhớ các lệnh trước và sau khi merge
+- Đặc biệt là nhớ lưu các thay đổi
 
 ## Việc tiếp theo
 
-- luyện tập thật nhiều
+- Luyện tập thật nhiều
