@@ -12,7 +12,8 @@
   Làm xong, báo lại số Issue, link Issue và tên nhánh.
   ```
 
-- **Ghi chú:** [điền sau khi dùng]
+- **Ghi chú:**
+  - Đã dùng ở Ngày 12, 13: chạy đúng. Cần `gh` đã đăng nhập; số Issue và số PR dùng chung một dãy số, nên đoán trước được.
 
 ## Tóm tắt thay đổi trước khi commit
 
@@ -27,7 +28,8 @@
   Chỉ đọc và báo lại kết quả. Không sửa file, không commit khi tôi chưa yêu cầu.
   ```
 
-- **Ghi chú:** [điền sau khi dùng]
+- **Ghi chú:**
+  - Đã dùng ở Ngày 12: Claude chỉ ra bước bị bỏ qua và quét tên thật trước khi commit.
 
 ## Commit, push và tạo PR
 
@@ -42,7 +44,8 @@
   Làm xong, báo lại danh sách file đã commit và link PR.
   ```
 
-- **Ghi chú:** [điền sau khi dùng]
+- **Ghi chú:**
+  - Đã dùng ở Ngày 12: lời nhắn tự đặt lệch quy ước nên Claude hỏi lại trước khi commit. Nên dán đúng lời nhắn đã đề xuất ở bước tóm tắt.
 
 ## Dọn dẹp sau khi merge
 
@@ -58,4 +61,5 @@
   Làm xong, báo lại kết quả từng bước.
   ```
 
-- **Ghi chú:** [điền sau khi dùng]
+- **Ghi chú:**
+  - Đã dùng ở Ngày 12 sau PR #20: chạy đủ 3 bước, Issue tự đóng nhờ dòng "Closes". Sau đó tự kéo thẻ trên bảng Project sang Done.
