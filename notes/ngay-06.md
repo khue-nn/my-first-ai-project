@@ -8,7 +8,7 @@
 
 ## Nội dung đã học
 
-- Đoạn prompt tốt cần 6 yếu tố: nhiệm vụ, bối cảnh và mục đích, tài liệu (nếu có), nội dung yêu cầu, định dạng cho câu trả lời của claude, thêm điều kiện ràng buộc
+- Đoạn prompt tốt cần 6 yếu tố: nhiệm vụ, bối cảnh và mục đích, tài liệu (nếu có), nội dung yêu cầu, định dạng cho câu trả lời của Claude, thêm điều kiện ràng buộc
 
 ## Thực hành
 
@@ -38,7 +38,7 @@
 
 ## Khó khăn và cách giải quyết
 
-- Tôi không phải là dân công nghệ thông tin, nên việc tiếp thu kiến thức và sử dụng VS code khá khó khăn
+- Tôi không phải là dân công nghệ thông tin, nên việc tiếp thu kiến thức và sử dụng VS Code khá khó khăn
 
 ## Ghi nhớ chính
 

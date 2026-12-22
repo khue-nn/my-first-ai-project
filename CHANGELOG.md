@@ -2,6 +2,28 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
+## [v0.12.0] - 2026-12-22
+
+### Thêm mới
+
+- Thư viện prompt: so sánh báo giá nhà cung cấp (so-sanh-bao-gia.md).
+- Ghi chú ngày 1, 2 (lấy từ lịch sử Git) và ngày 13.
+- Mục "Cấu trúc repo" trong README.
+
+### Thay đổi
+
+- Chuẩn hóa viet-va-sua-tai-lieu.md, tom-tat-phan-tich.md, lap-trinh.md sang dạng Mục đích, Prompt, Ghi chú.
+- Điền ghi chú cho 4 prompt trong github.md.
+- Mục lục thư viện trong prompts/README.md: thêm so-sanh-bao-gia.md.
+- Điền các mục còn trống trong ghi chú ngày 3, 4, 5, 8; chuyển câu cảm nhận ngày 3 sang mục Khó khăn.
+
+### Sửa lỗi
+
+- Chính tả và viết hoa tên riêng trong ghi chú ngày 4, 6–10.
+- "Github" thành "GitHub" trong nguyen-tac-viet-prompt.md và mục lục.
+- Thụt lề khối code trong ghi chú ngày 7.
+- Thiếu dòng trống trong CLAUDE.md và cuối một số file.
+
 ## [v0.11.0] - 2026-12-17
 
 ### Thêm mới

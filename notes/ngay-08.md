@@ -12,8 +12,8 @@
 
 ## Thực hành
 
-- Lệnh / prompt đã dùng: Đã thực thành
-- Kết quả: kết quả ổn
+- Lệnh / prompt đã dùng: Đã thực hành: phân tích `data/chi-phi-mau.csv`, tóm tắt một báo cáo tuần mẫu.
+- Kết quả: Kết quả ổn: tổng vượt dự toán 149 triệu (khoảng 5%), xếp hạng đúng.
 
 ## Khó khăn và cách giải quyết
 
@@ -21,7 +21,7 @@
 
 ## Ghi nhớ chính
 
-- Cần yêu cầu cụ thể để claude làm đúng ý
+- Cần yêu cầu cụ thể để Claude làm đúng ý
 
 ## Việc tiếp theo
 

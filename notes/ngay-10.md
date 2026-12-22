@@ -25,4 +25,4 @@
 
 ## Việc tiếp theo
 
-- học ngày 11
+- Học ngày 11

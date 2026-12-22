@@ -19,9 +19,9 @@ Câu nên thêm: "Nếu thiếu thông tin, hãy hỏi tôi trước."
 
 ## Prompt của tôi
 
-### Học Github và Claude AI trong 14 ngày
+### Học GitHub và Claude AI trong 14 ngày
 
-- **Mục đích:** học tập Github và Claude AI trong 14 ngày.
+- **Mục đích:** học tập GitHub và Claude AI trong 14 ngày.
 - **Prompt:**
 
   ```text
