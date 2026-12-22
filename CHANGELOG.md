@@ -2,6 +2,15 @@
 
 Ghi chú cập nhật phiên bản. Phiên bản mới nhất đặt ở đầu tệp.
 
+## [v1.0.0] - 2026-12-22
+
+### Thêm mới
+
+- Hoàn thành lộ trình 14 ngày.
+- Mục "Kết quả sau 14 ngày" trong README: tự đánh giá 4 mục tiêu, kèm bằng chứng trong repo.
+- Mục "Mục tiêu tiếp theo" trong README.
+- Ghi chú ngày 14.
+
 ## [v0.12.0] - 2026-12-22
 
 ### Thêm mới

@@ -41,7 +41,24 @@ Kho lưu trữ học tập: làm quen với GitHub cơ bản và ứng dụng Cl
 - [x] **Ngày 11:** Kết hợp GitHub và Claude thành một quy trình làm việc hoàn chỉnh.
 - [x] **Ngày 12:** Thực hành một dự án nhỏ từ đầu đến cuối.
 - [x] **Ngày 13:** Rà soát, chuẩn hóa tài liệu và cấu trúc thư mục.
-- [ ] **Ngày 14:** Tổng kết, đánh giá kết quả và đặt mục tiêu tiếp theo.
+- [x] **Ngày 14:** Tổng kết, đánh giá kết quả và đặt mục tiêu tiếp theo.
+
+## ✅ Kết quả sau 14 ngày
+
+Tự đánh giá: 1 = chưa đạt, 3 = làm được khi có hướng dẫn, 5 = tự làm được.
+
+| Mục tiêu | Điểm | Bằng chứng trong repo |
+|---|:---:|---|
+| Quy trình GitHub cơ bản: repository, commit, branch, pull request, issue | 3/5 | 12 Pull Request đã merge, mỗi ngày một Issue; quy trình lưu trong [prompts/github.md](prompts/github.md) |
+| Ứng dụng Claude: viết, tóm tắt, phân tích, lập kế hoạch, hỗ trợ lập trình | 2/5 | 19 prompt mẫu trong [prompts/](prompts/README.md); 2 script, ví dụ [scripts/so-sanh-bao-gia.ps1](scripts/so-sanh-bao-gia.ps1) |
+| Lưu lại quá trình học: ghi chú, prompt mẫu, sản phẩm thực hành | 4/5 | Ghi chú đủ các ngày học trong [notes/](notes/) |
+| Thói quen làm việc có hệ thống: ghi chép, kiểm soát phiên bản, cải tiến | 4/5 | 13 phiên bản (v0.1.0 đến v1.0.0) ghi trong [CHANGELOG.md](CHANGELOG.md); rà soát và chuẩn hóa ở [ngày 13](notes/ngay-13.md) |
+
+Đã áp dụng vào công việc thật: thư xin nghỉ việc và mẫu thư từ chối nhà cung cấp.
+
+## 🔭 Mục tiêu tiếp theo
+
+- **Quản lý tồn kho bằng dữ liệu và script (hạn 2027-01-21):** tạo 3 file CSV mẫu (danh mục hàng, phiếu nhập, phiếu xuất), nhờ Claude viết script tính tồn kho và cảnh báo hàng dưới mức tối thiểu, tự tính tay đối chiếu 2 mặt hàng; dữ liệu kinh doanh thật để ở repo riêng chế độ Private.
 
 ## 📝 Quy ước ghi chú cập nhật phiên bản
 
